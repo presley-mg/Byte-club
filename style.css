@@ -1,0 +1,37 @@
+body{
+  margin:0 ; min-height:100vh ;
+  display:flex ; 
+  align-items:center ; 
+  justify-content:center ;
+  font-family:'Lora', serif;
+  text-align:center;
+  color:rgb(253, 53, 53); 
+  background: white;
+   flex-direction:column;
+}
+
+.carte{
+  max-width:480px;
+  margin:20px; 
+  padding:30px 40px;
+  border:8px double green ;
+  border-radius: 45px;
+  box-shadow:0 10px 30px green;
+  animation:bouge 2s  ease-in-out infinite;
+}
+.carte p{ font-size:18px; }
+.carte h1{font-family: "Corinthia", cursive;
+  font-weight: 900;
+  font-style: normal;
+font-size : 64px }
+p.groupe_c{ margin-top:19px; font-style:italic }
+
+@keyframes bouge{
+  55%{ transform:translateY(-12px) }
+}
+
+#compteur{
+  font-size:32px; 
+  color:green;
+  margin-top:10px
+}
