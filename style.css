@@ -33,9 +33,14 @@ p.groupe_c{ margin-top:19px; font-style:italic }
 }
 
 #compteur{
-  font-size:32px; 
-  color:green;
-  margin-top:10px
+  font-size:26px;
+  font-weight:bold;
+  color:white;
+  background:green;
+  padding:14px 30px;
+  margin:15px;
+  border-radius:50px;
+  box-shadow:0 6px 18px  green;
 }
 @media (max-width:600px){
   .carte{ margin:15px; padding:15px 12px; border-width:6px; border-radius:30px }
